@@ -1,0 +1,133 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% example.tex — Sample résumé using the resume.cls class
+%
+% Compile with:  pdflatex example.tex  (run twice if hyperlinks misbehave)
+%   Command: latexmk -pdf example.tex
+%
+% rSubsection argument order:
+%   {Title}{Organisation/Link}{Location}{Date}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass{resume}
+
+%----------------------------------------------------------------------------------------
+%  NAME & CONTACT INFO
+%----------------------------------------------------------------------------------------
+\name{Jane Doe}
+
+\contactinfo{+886-912-345-678}
+\contactinfo{\href{mailto:jane.doe@email.com}{jane.doe@email.com}}
+\contactinfo{\href{https://example.com}{example.com}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%  EDUCATION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Education}
+  \begin{rSubsection}
+    {M.S.\ in Computer Science}
+    {National Taiwan University}
+    {}
+    {Sep 2022 -- Jun 2024}
+    \item Research Focus: Deep Learning for Natural Language Processing
+  \end{rSubsection}
+
+  \begin{rSubsection}
+    {B.S.\ in Computer Science}
+    {National Taiwan University}
+    {}
+    {Sep 2018 -- Jun 2022}
+    \item GPA: 3.85 / 4.00
+    \item Dean's List every semester
+  \end{rSubsection}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%  EXPERIENCE
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Experience}
+ 
+  %% Full usage: all four arguments
+  \begin{rSubsection}
+    {Software Engineer}
+    {\href{https://example.com}{Acme Technology Inc.}}
+    {San Francisco, CA}
+    {Jul 2024 -- Present}
+    \item Designed and implemented a microservice architecture serving 2M+ daily active users
+    \item Reduced API response latency by 40\% through query optimisation and caching strategies
+    \item Mentored 3 junior engineers and led weekly code-review sessions
+    \item Technologies: Go, TypeScript, gRPC, Docker, Kubernetes, PostgreSQL
+  \end{rSubsection}
+ 
+  %% Location omitted
+  \begin{rSubsection}
+    {Backend Engineering Intern}
+    {Startup Labs}
+    {}
+    {Jan 2022 -- Jun 2022}
+    \item Built a real-time notification pipeline using Kafka and WebSockets
+    \item Wrote integration tests that increased code coverage from 62\% to 91\%
+    \item Technologies: Python, Kafka, WebSockets, PostgreSQL, pytest
+  \end{rSubsection}
+ 
+\end{rSection}
+ 
+%----------------------------------------------------------------------------------------
+%  PROJECTS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Projects}
+ 
+  %% Only title and date
+  \begin{rSubsection}
+    {Open-Source CLI Tool}
+    {\href{https://github.com/janedoe/cli-tool}{GitHub}}
+    {}
+    {Jan 2025 -- Jun 2025}
+    \item Developed a cross-platform CLI productivity tool in Go; 500+ GitHub stars
+    \item Published to Homebrew and Snap; averaged 1\,200 downloads per month
+    \item Technologies: Go, Cobra, GitHub Actions, Homebrew, Snap
+  \end{rSubsection}
+ 
+  \begin{rSubsection}
+    {ML Paper Reproduction}
+    {}
+    {}
+    {Feb 2024 -- Jun 2024}
+    \item Reproduced the results of ``Attention Is All You Need'' in PyTorch from scratch
+    \item Achieved BLEU score within 1.2 points of the original paper on WMT'14 En--De
+    \item Technologies: Python, PyTorch, NumPy, Transformer, Machine Translation
+  \end{rSubsection}
+ 
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%  SKILLS
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Skills}
+
+  \begin{tabular}{@{} >{\bfseries}l @{\hspace{2ex}} l}
+    Programming        & Python, Go, TypeScript, C++, SQL \\
+    Frameworks / Tools & React, FastAPI, gRPC, PyTorch, Docker \\
+    Languages          & Mandarin (native), English (fluent)
+  \end{tabular}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%  ADDITIONAL INFORMATION
+%----------------------------------------------------------------------------------------
+\begin{rSection}{Additional Information}
+ 
+  \begin{rSubsection}
+    {Exchange Program}
+    {\href{https://www.uni-stuttgart.de/en/study/study-programs/Computer-Science-M.Sc.-00001/}{M.Sc.\ CS, University of Stuttgart}}
+    {Stuttgart, Germany}
+    {Oct 2024 -- Mar 2025}
+    \item ECTS: 30 Credits
+    \item Coursework in autonomous systems and visual computing within the English-taught M.Sc.\ programme.
+  \end{rSubsection}
+ 
+\end{rSection}
+ 
+\end{document}
